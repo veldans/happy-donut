@@ -1,0 +1,179 @@
+/*login.php style*/
+.auth-container {
+    max-width: 380px; /* Diperkecil agar tidak kepanjangan */
+    margin: 100px auto;
+    background: #222;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #abd636;
+}
+
+.auth-container h2 {
+    text-align: center;
+    margin-bottom: 25px; /* Spacing yang lebih baik */
+    color: white;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px 15px; /* Padding kiri-kanan ditambah */
+    margin: 0 0 15px 0; /* Hapus margin-right, tambah margin-bottom */
+    border: none;
+    border-radius: 5px;
+    background: #acc734;
+    color: white;
+    display: block; /* Ganti dari flex ke block */
+    box-sizing: border-box; /* Pastikan padding tidak menambah lebar */
+    font-size: 14px;
+}
+
+.auth-form input::placeholder {
+    color: #aaa;
+}
+
+.auth-form input:focus {
+    outline: none;
+    background: #444;
+    border: 1px solid #e91e63;
+}
+
+.auth-form .btn {
+    width: 100%;
+    padding: 12px;
+    background: #e91e63;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 5px; /* Sedikit jarak dari input terakhir */
+    box-sizing: border-box;
+    transition: background 0.3s ease;
+}
+
+.auth-form .btn:hover {
+    background: #c2185b;
+}
+
+.auth-form p {
+    text-align: center;
+    margin-top: 20px; /* Jarak yang lebih konsisten */
+    color: #ccc;
+    font-size: 14px;
+}
+
+.auth-form a {
+    color: #e91e63;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-form a:hover {
+    text-decoration: underline;
+}
+
+.error {
+    background: #ff4d4d;
+    padding: 12px;
+    margin-bottom: 20px; /* Spacing yang konsisten */
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Responsive untuk layar kecil */
+@media (max-width: 480px) {
+    .auth-container {
+        margin: 50px 20px;
+        padding: 25px 20px;
+        max-width: none;
+    }
+    
+    .auth-form input,
+    .auth-form .btn {
+        padding: 14px;
+        font-size: 16px; /* Prevent zoom on iOS */
+    }
+}
+/*login.php style*/
+
+/*header.php style*/
+header {
+    background: #222;
+    padding: 15px 0;
+    color: white;
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+/*header.php style*/
+
+/*index.php style*/
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #acd148;
+    color: #fff;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.btn {
+    background: #e91e63;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    text-decoration: none;
+    border-radius: 5px;
+}
+    /*popup age style*/
+.popup {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(149, 218, 60, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+.popup-content {
+    background: white;
+    color: #83ce45;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+    /*popup age style*/
+/*index.php style*/
+
+/*footer.php style*/
+footer {
+    background: #d3c943;
+    color: #bbb;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+/*footer.php style*/
